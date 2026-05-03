@@ -1,0 +1,72 @@
+.dashboard{
+    display: flex;
+    justify-content: space-between;
+}
+.mainPage{
+    width: 100%;
+}
+.sidebar {
+  width: 300px;
+  background: #fff;
+  transition: transform 0.3s ease;
+}
+
+/* Mobile hidden */
+@media (max-width: 768px) {
+  .sidebar {
+    position: fixed;
+    left: 0;
+    top: 0;
+    height: 100vh;
+    z-index: 2;
+    transform: translateX(-100%);
+  }
+
+  .sidebar.open {
+    transform: translateX(0);
+  }
+}
+.mobileNavbar {
+  display: none;
+}
+@media (max-width: 768px) {
+  .mobileNavbar {
+    height: 56px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 0 16px;
+    background: white;
+    border-bottom: 1px solid #eee;
+    position: sticky;
+    top: 0;
+    z-index: 3;
+  }
+
+  .title {
+    font-weight: 600;
+  }
+}
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  z-index: 1;
+}
+.statsGridWrapper{
+  width: 100%;
+}
+.wrapper2{
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+@media(max-width:400px){
+  .wrapper2{
+  flex-direction: column;
+  gap: 30px;
+}
+.adminPart2{
+   padding: 20px 0px;
+}
+}

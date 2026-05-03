@@ -1,0 +1,63 @@
+.taskPage{
+    width: 100%;
+    max-height: 700px;
+    overflow-y: scroll;
+    display: flex;
+    flex-direction: column; 
+    padding: 20px 0px;
+}
+.taskPage .header{
+    width: 100%;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(82, 31, 129, 0.327);
+    color: rgb(82, 31, 129);
+    box-shadow: 0px 0px 5px black;
+}
+.taskPage .addTaskHeader{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+    padding:10px 20px;
+     border-top: 1px solid rgba(92, 92, 92, 0.653);
+      border-bottom: 1px solid rgba(92, 92, 92, 0.653);
+    /* border-radius: 10px; */
+}
+.addTaskHeader button{
+    background-color: green;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 7px;
+    border: none;
+    padding: 10px 15px;
+}
+.addMemberHeader{
+    display: flex;
+    justify-content: space-between;
+    padding:10px 20px;
+   border-top: 1px solid rgba(92, 92, 92, 0.653);
+    border-bottom: 1px solid rgba(92, 92, 92, 0.653);
+    /* border-radius: 10px; */
+}
+.addMemberHeader button{
+    background-color: orangered;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 7px;
+    border: none;
+    padding: 10px 15px;
+}
+.taskList{
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 30px;
+}
+.membersList{
+    padding: 20px;
+}
