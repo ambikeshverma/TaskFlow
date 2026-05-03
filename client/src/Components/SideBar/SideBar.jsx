@@ -5,7 +5,7 @@ import {
   IconReceipt2,
   IconSwitchHorizontal,
 } from '@tabler/icons-react';
-import { Code, Group } from '@mantine/core';
+import { Code, Group,Text } from '@mantine/core';
 import classes from './SideBar.module.css';
 import { NavLink, useNavigate } from 'react-router-dom';
 
@@ -40,7 +40,8 @@ const handleLogout = () => {
     <nav className={classes.navbar}>
       <div className={classes.navbarMain}>
         <Group className={classes.header} justify="space-between">
-          <Code fw={700}>Task Flow </Code>
+          <Text s="lg" fw={700}>Task Flow</Text>
+          <Code fw={700}>Admin Panel </Code>
         </Group>
         {links}
       </div>

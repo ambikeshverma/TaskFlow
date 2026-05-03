@@ -83,7 +83,6 @@ const LoginPage = () => {
           />
 
           <Group justify="space-between">
-            <Checkbox label="Remember me" />
             <Anchor size="sm">
               Forgot password?
             </Anchor>
@@ -92,9 +91,6 @@ const LoginPage = () => {
             {loading?<Loader size={25} color='white'></Loader>:"Login"}
           </Button>
           <Divider label="OR" labelPosition="center" />
-          <Button variant="default" fullWidth>
-            Continue with Google
-          </Button>
           <Text size="sm" align="center">
             Don’t have an account?{" "}
             <Anchor onClick={()=>navigate('/register')}>
